@@ -1,0 +1,22 @@
+#rt-share-button {
+    position: fixed; right: 28px; bottom: 28px; z-index: 2000;
+    padding: 12px 22px; border-radius: 999px; border: none; cursor: pointer;
+    background: var(--color-primary-element); color: var(--color-primary-element-text);
+    font-weight: bold; font-size: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+#rt-share-button:hover { filter: brightness(1.1); }
+#rt-share-overlay {
+    position: fixed; inset: 0; z-index: 3000; background: rgba(0, 0, 0, .4);
+    display: flex; align-items: center; justify-content: center;
+}
+#rt-share-overlay .rt-dialog {
+    background: var(--color-main-background); color: var(--color-main-text);
+    border-radius: var(--border-radius-large, 12px); padding: 24px; width: min(460px, 92vw);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .3); display: flex; flex-direction: column; gap: 6px;
+}
+#rt-share-overlay h2 { font-size: 20px; margin: 0 0 8px; }
+#rt-share-overlay input, #rt-share-overlay textarea { width: 100%; margin-bottom: 8px; }
+#rt-share-overlay .rt-buttons { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+#rt-share-overlay .rt-status { min-height: 20px; }
+#rt-share-overlay .rt-ok { color: var(--color-success-text, green); font-weight: bold; }
+#rt-share-overlay .rt-err { color: var(--color-error-text, #c00); font-weight: bold; }

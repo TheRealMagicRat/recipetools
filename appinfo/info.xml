@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>recipetools</id>
+    <name>Recipe Tools</name>
+    <summary>Extra tools for the Cookbook app: share a recipe by email</summary>
+    <description>Adds a Share button to Cookbook recipe pages that emails a nicely formatted recipe (with photo) to anyone. Works alongside Cookbook without changing it. Requires the Cookbook app and working Nextcloud email settings.</description>
+    <version>0.1.0</version>
+    <licence>agpl</licence>
+    <author>Pat Flanders</author>
+    <namespace>RecipeTools</namespace>
+    <category>tools</category>
+    <website>https://github.com/TheRealMagicRat/recipetools</website>
+    <bugs>https://github.com/TheRealMagicRat/recipetools/issues</bugs>
+    <repository type="git">https://github.com/TheRealMagicRat/recipetools.git</repository>
+    <dependencies>
+        <nextcloud min-version="34" max-version="34"/>
+    </dependencies>
+</info>
