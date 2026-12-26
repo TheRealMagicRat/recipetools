@@ -3,9 +3,9 @@
       xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>recipetools</id>
     <name>Recipe Tools</name>
-    <summary>Extra tools for the Cookbook app: share a recipe by email</summary>
-    <description>Adds a Share button to Cookbook recipe pages that emails a nicely formatted recipe (with photo) to anyone. Works alongside Cookbook without changing it. Requires the Cookbook app and working Nextcloud email settings.</description>
-    <version>0.1.1</version>
+    <summary>Extra tools for the Cookbook app: share a recipe by email, print your cookbook to PDF</summary>
+    <description>Adds a Share button to Cookbook recipe pages that emails a nicely formatted recipe (with photo) to anyone, and a Print Cookbook button that turns your whole cookbook, or chosen categories, into one PDF book with a contents page and an index. Works alongside Cookbook without changing it. Requires the Cookbook app and working Nextcloud email settings.</description>
+    <version>0.2.0</version>
     <licence>agpl</licence>
     <author>Pat Flanders</author>
     <namespace>RecipeTools</namespace>

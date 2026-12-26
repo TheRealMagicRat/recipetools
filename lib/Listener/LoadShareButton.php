@@ -9,7 +9,7 @@ use OCP\EventDispatcher\IEventListener;
 use OCP\IRequest;
 use OCP\Util;
 
-/** Loads the Share button script, but only on Cookbook pages. @template-implements IEventListener<Event> */
+/** Loads the Share and Print Cookbook button scripts, but only on Cookbook pages. @template-implements IEventListener<Event> */
 class LoadShareButton implements IEventListener {
     public function __construct(private IRequest $request) {
     }
@@ -23,6 +23,7 @@ class LoadShareButton implements IEventListener {
             return;
         }
         Util::addScript('recipetools', 'share');
+        Util::addScript('recipetools', 'print');
         Util::addStyle('recipetools', 'share');
     }
 }

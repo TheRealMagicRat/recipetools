@@ -20,3 +20,37 @@
 #rt-share-overlay .rt-status { min-height: 20px; }
 #rt-share-overlay .rt-ok { color: var(--color-success-text, green); font-weight: bold; }
 #rt-share-overlay .rt-err { color: var(--color-error-text, #c00); font-weight: bold; }
+
+/* Print Cookbook */
+#rt-print-button {
+    position: fixed; right: 28px; bottom: 28px; z-index: 2000;
+    padding: 12px 22px; border-radius: 999px; border: none; cursor: pointer;
+    background: var(--color-primary-element); color: var(--color-primary-element-text);
+    font-weight: bold; font-size: 15px; box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+#rt-print-button:hover { filter: brightness(1.1); }
+#rt-print-overlay {
+    position: fixed; inset: 0; z-index: 3000; background: rgba(0, 0, 0, .4);
+    display: flex; align-items: center; justify-content: center;
+}
+#rt-print-overlay .rt-dialog {
+    background: var(--color-main-background); color: var(--color-main-text);
+    border-radius: var(--border-radius-large, 12px); padding: 24px; width: min(500px, 92vw);
+    max-height: 90vh; overflow-y: auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .3); display: flex; flex-direction: column; gap: 6px;
+}
+#rt-print-overlay h2 { font-size: 20px; margin: 0 0 8px; }
+#rt-print-overlay input[type=text] { width: 100%; margin-bottom: 8px; }
+#rt-print-overlay .rt-section { font-weight: bold; margin-top: 8px; }
+#rt-print-overlay .rt-cats {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 12px;
+    max-height: 32vh; overflow-y: auto; padding: 4px 0 4px 20px;
+}
+#rt-print-overlay .rt-photos { display: flex; flex-direction: column; gap: 2px; }
+#rt-print-overlay label { cursor: pointer; }
+#rt-print-overlay .rt-buttons { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+#rt-print-overlay .rt-status { min-height: 20px; margin-top: 8px; }
+#rt-print-overlay .rt-ok { color: var(--color-success-text, green); font-weight: bold; }
+#rt-print-overlay .rt-err { color: var(--color-error-text, #c00); font-weight: bold; }
+#rt-print-overlay .rt-links { display: flex; gap: 8px; margin-top: 10px; }
+#rt-print-overlay .rt-links a.button { padding: 8px 16px; border-radius: var(--border-radius-element, 8px); text-decoration: none; }
